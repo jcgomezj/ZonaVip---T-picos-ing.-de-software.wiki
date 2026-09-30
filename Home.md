@@ -96,3 +96,7 @@ def ejecutar(self, datos: ReservaBoletaDTO):
 - El **Service Layer** recibe sus repositorios inyectados en el constructor,
   lo que permite reemplazarlos por mocks en los tests unitarios sin
   necesidad de una base de datos real.
+
+## Taller 02 — Patrón Estrangulador
+
+- [Migración a Microservicios (Strangler Pattern)](Migración-a-Microservicios-\(Strangler-Pattern\)) — matriz de decisión, extracción del módulo de QR a un microservicio Flask y orquestación del tráfico con Nginx + Docker.
