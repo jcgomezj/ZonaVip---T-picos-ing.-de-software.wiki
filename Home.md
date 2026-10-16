@@ -100,3 +100,7 @@ def ejecutar(self, datos: ReservaBoletaDTO):
 ## Taller 02 — Patrón Estrangulador
 
 - [Migración a Microservicios (Strangler Pattern)](Migración-a-Microservicios-\(Strangler-Pattern\)) — matriz de decisión, extracción del módulo de QR a un microservicio Flask y orquestación del tráfico con Nginx + Docker.
+
+## Entrega 2 — Microservicios, Integración y Resiliencia
+
+- [Entrega 2 — Microservicios, Integración y Resiliencia](Entrega-2-Microservicios,-Integración-y-Resiliencia) — ecosistema híbrido (2 microservicios Flask), API Gateway Nginx, Celery + Redis (async), Adapter de terceros, i18n ES/EN y despliegue en AWS EC2.
